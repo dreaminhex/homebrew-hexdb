@@ -7,28 +7,28 @@
 class Hexdb < Formula
   desc "Document database with REST, GraphQL, SQL, replication and an admin UI"
   homepage "https://hexdb.app"
-  version "2.9.1"
+  version "3.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/dreaminhex/hexdb/releases/download/v#{version}/hexdb-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "dd8642910af6c8d2362b4420b0b2b94a4c6adcda754cf8d1a41b634caa0759bb"
+      sha256 "0d7c87a4ed447165a8a1f794134b95375590099f18bee1ce2350143b7ff6911c"
     end
     on_intel do
       url "https://github.com/dreaminhex/hexdb/releases/download/v#{version}/hexdb-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "48a04e8371d1c430f2b4355e612ff84ae1a045d044e77396c802db73118d737d"
+      sha256 "1356a2ce64b631995fd3b74abbed58d6f778a84ae79e9bd1d356b0a6e030419d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/dreaminhex/hexdb/releases/download/v#{version}/hexdb-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "43a802db105ecb61e5a28b85bd2aee93b099b82d537aec9b2100d2786165ec92"
+      sha256 "7713bc6e1f957e8bc7c9ea23dfa35e5e5144c429089a378762159440c8f6295b"
     end
     on_intel do
       url "https://github.com/dreaminhex/hexdb/releases/download/v#{version}/hexdb-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c1b4566459a5959bbd3fd7366aefae09d06d1195cd067e069aa41e3df2a4ce80"
+      sha256 "65cf8dc0072649a84e8bbecb85f86925d383f4bfead663920ab269e958aa16e8"
     end
   end
 
